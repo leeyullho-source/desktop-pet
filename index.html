@@ -117,11 +117,11 @@ footer{background:var(--line);color:#fff;text-align:center;padding:26px 16px;fon
    <h1>바탕화면에 사는<br>작은 메신저 친구</h1>
    <p class="lead">데스크펫 메신저는 화면 아래를 걸어 다니는 캐릭터로 대화하는 앱이에요. 창을 열지 않아도 친구 캐릭터 위에 말이 떠오르고, 두 번 톡톡 눌러 바로 답해요.</p>
    <div class="dl" id="dl">
-    <a class="btn main" id="dl-win" href="#install">Windows 다운로드<span>Windows 10·11 · 117MB</span></a>
-    <a class="btn" id="dl-mac" href="#install">Mac 다운로드<span>macOS 12 이상 · 인텔·애플 칩 · 216MB</span></a>
+    <a class="btn main" id="dl-win" href="#install">Windows 다운로드<span>Windows 10·11 · 약 120MB</span></a>
+    <a class="btn" id="dl-mac" href="#install">Mac 다운로드<span>macOS 12 이상 · 인텔·애플 칩 · 약 220MB</span></a>
    </div>
-   <p class="small" id="dl-note">지금은 초대받은 분만 쓰는 테스트 버전이에요 (버전 0.1.1). 휴대폰(안드로이드·아이폰) 앱은 아직 없어요.</p>
-   <p class="small">버튼을 누르면 Google 드라이브가 열려요. 오른쪽 위 <b>다운로드</b>(↓)를 누르고, "바이러스 검사를 할 수 없습니다" 안내가 뜨면 <b>무시하고 다운로드</b>를 누르세요. 파일이 커서 뜨는 안내예요.</p>
+   <p class="small" id="dl-note">지금은 초대받은 분만 쓰는 테스트 버전이에요 (버전은 파일 이름에 있어요). 휴대폰(안드로이드·아이폰) 앱은 아직 없어요.</p>
+   <p class="small">버튼을 누르면 Google 드라이브 폴더가 열려요. 안의 설치 파일을 누른 뒤 오른쪽 위 <b>다운로드</b>(↓)를 누르고, "바이러스 검사를 할 수 없습니다" 안내가 뜨면 <b>무시하고 다운로드</b>를 누르세요. 파일이 커서 뜨는 안내예요.</p>
   </div>
   <div class="desk" role="img" aria-label="바탕화면 아래에 캐릭터 세 마리가 서 있고, 머리 위에 대화가 떠 있는 예시 화면">
    <div class="win" style="left:6%;top:8%;width:52%;height:48%"><b>보고서.docx</b><i style="width:80%"></i><i style="width:65%"></i><i style="width:72%"></i><i style="width:50%"></i></div>
@@ -234,7 +234,7 @@ footer{background:var(--line);color:#fff;text-align:center;padding:26px 16px;fon
    <div class="box">
     <h3>Windows 10·11</h3>
     <ol>
-     <li>위의 <b>Windows 다운로드</b>로 받은 <code>DesktopPetMessenger-Setup-0.1.1.exe</code> 두 번 클릭</li>
+     <li>위의 <b>Windows 다운로드</b>로 받은 <code>DesktopPetMessenger-Setup-(버전).exe</code> 두 번 클릭</li>
      <li>"Windows의 PC 보호" 창 → <b>추가 정보</b> → <b>실행</b></li>
      <li><b>설치</b> → <b>마침</b></li>
      <li>오른쪽 아래 작업 표시줄의 동글이 아이콘 → <b>계정 · 서버</b></li>
@@ -243,7 +243,7 @@ footer{background:var(--line);color:#fff;text-align:center;padding:26px 16px;fon
    <div class="box">
     <h3>Mac</h3>
     <ol>
-     <li>위의 <b>Mac 다운로드</b>로 받은 <code>DesktopPetMessenger-0.1.1-mac.dmg</code>를 열고 앱을 <b>응용 프로그램</b> 폴더로 끌어 놓기</li>
+     <li>위의 <b>Mac 다운로드</b>로 받은 <code>DesktopPetMessenger-(버전)-mac.dmg</code>를 열고 앱을 <b>응용 프로그램</b> 폴더로 끌어 놓기</li>
      <li>앱을 Control 키 누른 채 클릭 → <b>열기</b> → 한 번 더 <b>열기</b></li>
      <li>그래도 안 열리면 시스템 설정 → 개인정보 보호 및 보안 → <b>그래도 열기</b></li>
      <li>"손상되었기 때문에 열 수 없습니다"가 뜨면 터미널에서 아래 한 줄 실행 후 다시 열기<br><code>xattr -cr "/Applications/Desktop Pet Messenger.app"</code></li>
@@ -264,14 +264,14 @@ footer{background:var(--line);color:#fff;text-align:center;padding:26px 16px;fon
  </div>
 </section>
 
-<footer>데스크펫 메신저 · Desktop Pet Messenger 0.1.1 테스트 버전</footer>
+<footer>데스크펫 메신저 · Desktop Pet Messenger 테스트 버전</footer>
 
 <script>
 {
-  // 다운로드 주소는 위 LINKS (Google 드라이브 공유 링크). 새 버전이면 LINKS·버전 글자만 바꾸면 됨
+  // 다운로드 주소 = Google 드라이브 폴더 공유 링크 (D-071). 새 버전은 폴더 안 파일만 바꾸면 되고 이 페이지는 안 고쳐도 됨
   const LINKS = {
-    win: 'https://drive.google.com/file/d/1VTQeVKSPS4E8DQxgic53C9ECLCr5IqmD/view?usp=sharing',
-    mac: 'https://drive.google.com/file/d/18HlwmLTxzAy1BJEHMEwkZX4OHWYwKSF3/view?usp=sharing'
+    win: 'https://drive.google.com/drive/folders/1ctURctK-6oetmN7eEBPzi8ja4NhzD-4L?usp=sharing',
+    mac: 'https://drive.google.com/drive/folders/1enfsi3B2hdnq_be97igmENHGKoe8KvKa?usp=sharing'
   }
   const CAST = [
     ['dongle', '동글이', '기본 모습'],
